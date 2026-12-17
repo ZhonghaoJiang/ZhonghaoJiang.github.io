@@ -16,6 +16,12 @@ redirect_from:
   ACM Computing Surveys (CSUR 2026) \
   [[PDF]](https://arxiv.org/abs/2512.22256) [[Artifacts]](https://github.com/ZhonghaoJiang/Awesome-Issue-Solving)
 
+* <span class="publication-label">[ICLR'27]</span>
+  **History-Aware and Scope-Constrained Skill Evolution for Coding Agents** \
+  Xuyang Zheng\*, <u>Zhonghao Jiang</u>\*, Zhongxin Liu, Tao Jiang, Jianfeng Chen, Shuiguang Deng \
+  The 15th International Conference on Learning Representations (ICLR 2027) \
+  [[PDF]]() [[Code]]()
+
 * <span class="publication-label">[Preprint]</span>
   **Well-Specified and Well-Tested? Assessing SWE-bench-Style Datasets with a Self-Evolving Agent** \
   <u>Zhonghao Jiang</u>\*, Xuyang Zheng\*, Yanfu Yan, Zhongxin Liu, Lingfeng Bao, Shuiguang Deng \
